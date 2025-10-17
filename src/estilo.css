@@ -1,0 +1,39 @@
+body{
+    background-color: #9fd7e0;
+    display: flex;
+    justify-content:center;
+    align-item:center;
+
+}
+
+
+.container{
+
+    background-color: #defaff;
+    padding:30px;
+    border-radius:20px;
+    width:300px;
+    text-align:center;
+    box-shadow:0 4px 10px #867a8c;
+
+}
+input{
+    width:70%;
+    padding:8px;
+    margin: 10px 0;
+
+}
+.botao{
+     width:70%;
+     padding:8px;
+     margin: 10px 0;
+     box-shadow:0 4px 10px #867a8c;
+
+ }
+
+.botao:hover{
+    transform:scale(1.05);
+    box-shadow:0 4px 10px #867a8c;
+}
+
+
